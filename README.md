@@ -74,7 +74,7 @@ The notebook source of truth is [`scripts/build_notebooks.py`](scripts/build_not
 
 ## Methodology
 
-Per the [PAIML Provable Contracts methodology](https://github.com/paiml/pmat): **never write code without a contract**. Every public function in this workspace is bound to at least one contract via `contracts/binding.yaml`, and `pmat comply check` blocks the build if a binding is missing.
+Per the [PAIML Provable Contracts methodology](https://github.com/paiml/paiml-mcp-agent-toolkit): **never write code without a contract**. Every public function in this workspace is bound to at least one contract via `contracts/binding.yaml`, and `pmat comply check` blocks the build if a binding is missing.
 
 The course this repo accompanies is the final algorithmic-foundations course in a 31-course Rust specialization, taken after [c7 Design by Provable Contracts](https://github.com/paiml/provable-contracts). Familiarity with `pv` and YAML contract authoring is assumed.
 
